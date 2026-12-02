@@ -72,3 +72,4 @@ for i, product in enumerate(products, start=1):
 
 print("Total Products:", Product.get_product_count())
 print("Total Inventory Value:", total_inventory)
+
