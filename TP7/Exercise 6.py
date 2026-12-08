@@ -10,6 +10,7 @@ class MLModel:
     def predict(self, data):
         print(f"Prediction: {data}")
 
+
 class LinearRegression(MLModel):
 
     def train(self):
