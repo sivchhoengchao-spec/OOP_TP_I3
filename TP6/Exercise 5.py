@@ -38,6 +38,7 @@ course1.add_student("Bob")
 course1.add_student("Charlie")
 course1.add_student("David")
 
+
 course1.remove_student("Bob")
 
 course1.display_students()
