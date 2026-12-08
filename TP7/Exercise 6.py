@@ -1,4 +1,3 @@
-
 class MLModel:
 
     def __init__(self, model_name, learning_rate):
