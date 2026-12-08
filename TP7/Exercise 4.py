@@ -46,7 +46,6 @@ class CurrentAccount(Account):
 savings = SavingsAccount("Visal", 2000, 5)
 current = CurrentAccount("Dara", 2000, 500)
 
-
 print("Savings Account")
 print("Owner:", savings.owner)
 print("Balance:", savings.balance)
@@ -54,7 +53,6 @@ print(f"Interest Rate: {savings.interest_rate}%")
 print("Interest:", savings.calculate_interest())
 
 print()
-
 
 print("Current Account")
 print("Owner:", current.owner)
