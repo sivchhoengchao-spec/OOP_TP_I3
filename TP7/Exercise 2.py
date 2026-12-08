@@ -24,5 +24,6 @@ class laptop(Computer):
     def get_info(self):
         return f"{super().get_info()}\nBattery Life: {self.battery_life} hours\nWeight: {self.weight} kg"
 
+
 laptop1 = laptop("Dell", 1200, "Intel Core i7", 16, 8, 2.5)
 print(laptop1.get_info())
