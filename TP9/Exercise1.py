@@ -1,4 +1,3 @@
-# Class 1: Book
 class Book:
 
     def __init__(self, title, author, ISBN):
